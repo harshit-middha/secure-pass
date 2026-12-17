@@ -1,0 +1,6 @@
+{
+  "name": "SecurePass – Password Security Analyzer & Generator",
+  "description": "A client-side cybersecurity toolkit for password strength and entropy analysis, cryptographically secure random password generation, PBKDF2-HMAC-SHA256 storage simulation, and password attack vector education.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
